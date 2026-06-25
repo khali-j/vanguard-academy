@@ -1,0 +1,20 @@
+# Ignore Composer vendor folder
+/vendor/
+
+# Ignore environment-specific config (if you had one)
+.env
+
+# Ignore uploaded images (optional – you may keep a few sample images)
+# If you want to keep sample images, don't ignore the whole folder
+assets/images/teachers/*
+assets/images/gallery/*
+!assets/images/teachers/default.jpg
+!assets/images/gallery/.gitkeep
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE files
+.vscode/
+.idea/

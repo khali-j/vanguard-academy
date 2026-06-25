@@ -1,0 +1,42 @@
+body.dark-mode {
+  background-color: #1a1a2e;
+  color: #e0e0e0;
+}
+
+body.dark-mode .bg-light {
+  background-color: #16213e !important;
+}
+
+body.dark-mode .card {
+  background-color: #0f3460;
+  color: #e0e0e0;
+  border-color: #1a1a2e;
+}
+
+body.dark-mode .navbar-dark {
+  background-color: #0f3460 !important;
+}
+
+body.dark-mode .text-muted {
+  color: #a0a0a0 !important;
+}
+
+body.dark-mode .form-control,
+body.dark-mode .form-select {
+  background-color: #16213e;
+  color: #e0e0e0;
+  border-color: #0f3460;
+}
+
+body.dark-mode .table {
+  color: #e0e0e0;
+}
+
+body.dark-mode .table-striped>tbody>tr:nth-of-type(odd) {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+body.dark-mode .modal-content {
+  background-color: #16213e;
+  color: #e0e0e0;
+}
